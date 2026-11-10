@@ -18,8 +18,7 @@
 ## Sobre mim
 
 - 🎓 Cursando **Ciência da Computação** no **Instituto Mauá de Tecnologia** (previsão: dez/2028)
-- ⚙️ Desenvolvedor com foco em **Back-end & Arquitetura**: APIs REST robustas, multi-tenancy e transações atômicas com **Java (Spring Boot)** e **Python (FastAPI)**
-- 🤖 Aplicação prática de **IA Generativa & Automação**: pipelines assíncronos (Celery/Redis) e geração estruturada de dados com LLMs
+- ⚙️ Desenvolvedor com foco em **Back-end & Arquitetura**: **Java (Spring Boot)** e **Python (FastAPI)**
 - 💻 **Freelancer**: desenvolvimento de interfaces modernas e entrega de aplicações web completas para negócios reais
 - 🎯 Buscando **estágio em Engenharia de Software** (Back-end ou Full Stack)
 - 🌎 **Idiomas:** Inglês avançado · Espanhol intermediário
