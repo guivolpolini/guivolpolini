@@ -58,11 +58,11 @@ PWA offline-first de alta performance para gestão de foco, rotina acadêmica e 
 `React 19` `TypeScript` `Tailwind CSS v4` `Dexie.js` `PWA` `Vitest`
 
 ### 💼 [JobPilot](https://github.com/guivolpolini/jobpilot) · 2026
-Plataforma de inteligência e automação de candidaturas. Analisa vagas, calcula **compatibilidade real via IA (Score 0-100%)**, mapeia gaps de habilidades e gera currículos otimizados para ATS. Pipeline assíncrono com **FastAPI, Celery e Redis**, outputs estruturados via Pydantic v2 e persistência relacional assíncrona.
-`Python` `FastAPI` `PostgreSQL` `Redis` `Celery` `SQLAlchemy` `Docker` `Next.js`
+Plataforma de inteligência e automação de candidaturas. Analisa vagas, calcula **compatibilidade real via IA (Score 0-100%)**, mapeia gaps de habilidades e gera currículos otimizados para ATS. 
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Docker` `Next.js`
 
 ### 🧬 [DigestiveQuest](https://github.com/guivolpolini/DigestiveQuest) · 2024
-Jogo educativo desktop sobre o sistema digestório humano com gamificação em sala de aula. Arquitetura orientada a objetos com **padrão DAO e conexões JDBC**, persistência relacional em **MySQL**, controle de perfis de acesso (aluno vs professor) e prototipagem em **Python (CustomTkinter)**.
+Jogo educativo desktop sobre o sistema digestório humano com gamificação em sala de aula. Arquitetura orientada a objetos com **padrão DAO e conexões JDBC**, persistência relacional em **MySQL**, controle de perfis de acesso (aluno vs professor).
 `Java` `MySQL` `JDBC` `Java Swing` `Python`
 
 ---
