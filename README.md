@@ -31,7 +31,7 @@
   <img src="https://skillicons.dev/icons?i=java,python,fastapi,postgres,ts,react,nextjs,git" alt="Tecnologias">
 </p>
 
-- **Back-end & Dados:** Java (Spring Boot) · Python (FastAPI) · PostgreSQL 
+- **Back-end & Dados:** Java (Spring Boot) · Python (FastAPI) · PostgreSQL · SQL 
 - **Front-end:** TypeScript · React 19 · Next.js · 
 - **DevOps & Qualidade:** Git · Testes automatizados (JUnit / pytest / Vitest)
 
